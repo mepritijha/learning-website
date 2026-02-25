@@ -35,10 +35,23 @@
 </div>
 
 <script>
+function lucky(){
+let num = Math.floor(Math.random() * 100) + 1;
+document.getElementById("lucky").innerHTML = "Your Lucky Number is: " + num;
+}
 function showJoke(){
 let jokes=[
 "Why was math book sad? Because it had too many problems!",
 "What has hands but cannot clap? A clock!",
+  "Teacher: Homework kaha cha? Student: Sir, homework pani lockdown ma cha!",
+"Mobile slow bhayo bhane lagcha, uslai pani chutti chahiyo jasto cha!",
+"Exam ko bela matrai kitab sanga maya badcha!",
+"WiFi slow bhayo bhane ghar ma sabai scientist bancha!",
+"Diet start bhane pachi momo ko yaad dherai aaucha!",
+"Why don’t skeletons fight? They don’t have the guts!",
+"I’m on a seafood diet — I see food and I eat it!",
+"Why was the computer cold? It left its Windows open!",
+"Why did the student bring a ladder to school? Because he wanted to go to high school! 😄",
 "Why did student eat homework? Teacher said it was piece of cake!"
 ];
 let random=Math.floor(Math.random()*jokes.length);
@@ -48,4 +61,5 @@ document.getElementById("jokeBox").innerHTML=jokes[random];
 
 <script src="script.js"></script>
 </body>
+
 </html>
