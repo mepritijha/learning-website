@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Science Learning Zone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🔬 Science Learning Zone</h1>
+</header>
+
+<nav>
+<a href="index.html">Dashboard</a>
+<a href="english.html">English</a>
+<a href="math.html">Math</a>
+<a href="quiz.html">Quiz</a>
+<a href="fun.html">Fun</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Select Topic</h2>
+
+<select onchange="showScience(this.value)">
+<option value="">-- Select Topic --</option>
+<option value="solar">Solar System</option>
+<option value="states">States of Matter</option>
+<option value="plant">Parts of Plant</option>
+<option value="body">Human Body</option>
+<option value="animal">Animals</option>
+</select>
+
+<div id="scienceResult"></div>
+</div>
+
+</div>
+
+<script>
+function showScience(topic){
+let text="";
+
+if(topic=="solar"){
+text="<b>Solar System:</b><br>Sun is at the center.<br>Planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.<br>Earth supports life.";
+}
+else if(topic=="states"){
+text="<b>States of Matter:</b><br>Solid – Ice<br>Liquid – Water<br>Gas – Air<br><br>Water changes form with temperature.";
+}
+else if(topic=="plant"){
+text="<b>Plant Parts:</b><br>Root – absorbs water.<br>Stem – supports plant.<br>Leaf – makes food.<br>Flower – reproduction.";
+}
+else if(topic=="body"){
+text="<b>Human Body:</b><br>Brain – controls body.<br>Heart – pumps blood.<br>Lungs – breathing.<br>Stomach – digestion.";
+}
+else if(topic=="animal"){
+text="<b>Animals:</b><br>Herbivores – eat plants.<br>Carnivores – eat meat.<br>Omnivores – eat both.";
+}
+
+document.getElementById("scienceResult").innerHTML=text;
+}
+</script>
+
+</body>
+</html>

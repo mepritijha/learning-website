@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>English Learning Zone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>📘 English Grammar Zone</h1>
+</header>
+
+<nav>
+<a href="index.html">Dashboard</a>
+<a href="science.html">Science</a>
+<a href="math.html">Math</a>
+<a href="quiz.html">Quiz</a>
+<a href="fun.html">Fun</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Select Grammar Topic</h2>
+
+<select onchange="showGrammar(this.value)">
+<option value="">-- Select Topic --</option>
+<option value="noun">Noun</option>
+<option value="verb">Verb</option>
+<option value="adjective">Adjective</option>
+<option value="pronoun">Pronoun</option>
+<option value="tense">Tense</option>
+<option value="sentence">Types of Sentence</option>
+</select>
+
+<div id="grammarResult"></div>
+</div>
+
+<div class="card">
+<h2>Sentence Practice</h2>
+<button onclick="generateSentence()">Generate Example</button>
+<p id="sentenceBox"></p>
+</div>
+
+</div>
+
+<script>
+function showGrammar(topic){
+let text="";
+
+if(topic=="noun"){
+text="<b>Noun:</b> Name of person, place, animal or thing.<br><br>Examples:<br>Ram, School, Dog, Book.";
+}
+else if(topic=="verb"){
+text="<b>Verb:</b> Action word.<br><br>Examples:<br>Run, Eat, Write, Play.";
+}
+else if(topic=="adjective"){
+text="<b>Adjective:</b> Describes noun.<br><br>Examples:<br>Big house, Red ball, Happy child.";
+}
+else if(topic=="pronoun"){
+text="<b>Pronoun:</b> Replaces noun.<br><br>Examples:<br>He, She, It, They.";
+}
+else if(topic=="tense"){
+text="<b>Tense:</b><br>Present: I eat rice.<br>Past: I ate rice.<br>Future: I will eat rice.";
+}
+else if(topic=="sentence"){
+text="<b>Types of Sentence:</b><br>Statement: I like school.<br>Question: What is your name?<br>Exclamation: Wow!";
+}
+
+document.getElementById("grammarResult").innerHTML=text;
+}
+
+function generateSentence(){
+let sentences=[
+"The sun rises in the east.",
+"I love my country.",
+"She is reading a book.",
+"We play football daily.",
+"They are good students."
+];
+let random=Math.floor(Math.random()*sentences.length);
+document.getElementById("sentenceBox").innerHTML=sentences[random];
+}
+</script>
+
+</body>
+</html>

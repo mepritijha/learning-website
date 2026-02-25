@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fun Zone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🎮 Fun & Entertainment Zone</h1>
+</header>
+
+<nav>
+<a href="index.html">Dashboard</a>
+<a href="english.html">English</a>
+<a href="science.html">Science</a>
+<a href="math.html">Math</a>
+<a href="quiz.html">Quiz</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>🎲 Lucky Number Generator</h2>
+<button onclick="lucky()">Generate</button>
+<p id="lucky"></p>
+</div>
+
+<div class="card">
+<h2>😂 Joke Generator</h2>
+<button onclick="showJoke()">Show Joke</button>
+<p id="jokeBox"></p>
+</div>
+
+</div>
+
+<script>
+function showJoke(){
+let jokes=[
+"Why was math book sad? Because it had too many problems!",
+"What has hands but cannot clap? A clock!",
+"Why did student eat homework? Teacher said it was piece of cake!"
+];
+let random=Math.floor(Math.random()*jokes.length);
+document.getElementById("jokeBox").innerHTML=jokes[random];
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

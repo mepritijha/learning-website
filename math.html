@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Math Zone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🧮 Math Learning Zone</h1>
+</header>
+
+<nav>
+<a href="index.html">Dashboard</a>
+<a href="english.html">English</a>
+<a href="science.html">Science</a>
+<a href="quiz.html">Quiz</a>
+<a href="fun.html">Fun</a>
+</nav>
+
+<div class="container">
+
+<!-- Multiplication Table -->
+<div class="card">
+<h2>📚 Multiplication Table</h2>
+<input type="number" id="tableNumber" placeholder="Enter number (1-20)">
+<button onclick="generateTable()">Generate Table</button>
+<div id="tableResult"></div>
+</div>
+
+<!-- Mini Math Game -->
+<div class="card">
+<h2>🎮 Mini Addition Game</h2>
+<p id="question"></p>
+<input type="number" id="answer">
+<button onclick="checkAnswer()">Submit</button>
+</div>
+
+<!-- Simple Calculator -->
+<div class="card">
+<h2>🧮 Simple Calculator</h2>
+<input type="number" id="num1" placeholder="First Number">
+<input type="number" id="num2" placeholder="Second Number">
+<br><br>
+<button onclick="calculate('+')">+</button>
+<button onclick="calculate('-')">-</button>
+<button onclick="calculate('*')">*</button>
+<button onclick="calculate('/')">/</button>
+<p id="calcResult"></p>
+</div>
+
+<!-- Math Facts -->
+<div class="card">
+<h2>✨ Math Facts</h2>
+<p>• 2 is the only even prime number.</p>
+<p>• 1 is neither prime nor composite.</p>
+<p>• 10 x 10 = 100</p>
+<p>• A triangle has 3 sides.</p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<script>generateQuestion();</script>
+</body>
+</html>
